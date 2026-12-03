@@ -67,6 +67,12 @@ On CentOS/Fedora:
 
    $ yum install python-devel gcc redhat-rpm-config
 
+On SLES/openSUSE:
+
+.. code-block:: bash
+
+   $ zypper install python3-devel gcc
+
 Linking to libxxhash.so
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
