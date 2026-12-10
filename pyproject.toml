@@ -14,6 +14,12 @@ build-frontend = "build"
 select = "*-ios*"
 build-frontend = "build"
 
+# uv cannot inspect GraalPy 25.0.x on Windows (astral-sh/uv#23501),
+# so create the build environment with virtualenv instead.
+[[tool.cibuildwheel.overrides]]
+select = "gp*-win*"
+build-frontend = "build"
+
 [tool.mypy]
 warn_unused_configs = true
 disallow_any_generics = true
